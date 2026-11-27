@@ -1,0 +1,946 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>THE TEAM EAGLE – Digital MP Kashyap</title>
+<meta name="description" content="THE TEAM EAGLE – Digital MP Kashyap ki official community. Sahi jaankari, guidance aur community support.">
+<meta name="theme-color" content="#0b0b0c">
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="img/icon-192.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="manifest" href="manifest.json">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Team Eagle">
+<meta property="og:title" content="THE TEAM EAGLE – Digital MP Kashyap">
+<meta property="og:description" content="Free Meta, Google, Telegram &amp; WhatsApp Ads Setup • Free Training • Free Guidance — THE TEAM EAGLE by Digital MP Kashyap">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://the-team-eagle.vercel.app/">
+<link rel="canonical" href="https://the-team-eagle.vercel.app/">
+<meta property="og:site_name" content="THE TEAM EAGLE">
+<meta property="og:image" content="https://the-team-eagle.vercel.app/img/og-image.jpg?v=2">
+<meta property="og:image:secure_url" content="https://the-team-eagle.vercel.app/img/og-image.jpg?v=2">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="THE TEAM EAGLE logo">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="THE TEAM EAGLE – Digital MP Kashyap">
+<meta name="twitter:image" content="https://the-team-eagle.vercel.app/img/og-image.jpg?v=2">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Poppins:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0b0b0c; --card:#151517; --card2:#1c1c1f; --line:#2a2722;
+    --gold:#e3b54a; --gold2:#f7d98b; --gold3:#a87b22; --text:#f2efe8; --muted:#b5ad9c;
+    --wa:#25d366; --tg:#2aabee;
+    --grad:linear-gradient(135deg,#f7d98b 0%,#e3b54a 45%,#a87b22 100%);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:'Poppins','Noto Sans Devanagari',sans-serif;background:var(--bg);color:var(--text);line-height:1.6;overflow-x:hidden}
+  body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;
+    background:radial-gradient(600px 400px at 50% -100px,rgba(227,181,74,.18),transparent 70%),
+               radial-gradient(500px 500px at 110% 60%,rgba(227,181,74,.07),transparent 70%)}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  .gold{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .serif{font-family:'Cinzel',serif;letter-spacing:.5px}
+
+  /* NAV */
+  nav{position:sticky;top:0;z-index:50;background:rgba(11,11,12,.82);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:66px}
+  .brand{display:flex;align-items:center;gap:10px}
+  .brand img{width:40px;height:40px;border-radius:10px;object-fit:cover;box-shadow:0 0 0 1px rgba(227,181,74,.45),0 0 14px rgba(227,181,74,.25)}
+  .brand b{font-family:'Cinzel',serif;font-size:17px;display:block;line-height:1.1}
+  .brand small{font-size:10.5px;color:var(--muted);letter-spacing:1.5px;text-transform:uppercase}
+  .pill{font-size:11px;font-weight:600;padding:6px 12px;border-radius:99px;border:1px solid var(--gold3);color:var(--gold2);display:flex;align-items:center;gap:6px}
+  .pill i{width:7px;height:7px;border-radius:50%;background:var(--wa);box-shadow:0 0 8px var(--wa);animation:blink 1.6s infinite}
+  @keyframes blink{50%{opacity:.3}}
+
+  /* HERO */
+  .hero{padding:56px 0 40px;text-align:center}
+  .eyebrow{display:inline-block;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--gold);border:1px solid var(--line);padding:6px 14px;border-radius:99px;margin-bottom:22px;background:rgba(227,181,74,.05)}
+  .hero h1{font-size:clamp(34px,7vw,64px);line-height:1.08;font-weight:800}
+  .hero h2{font-size:clamp(18px,3.4vw,26px);font-weight:600;margin-top:14px}
+  .hero p.sub{color:var(--muted);margin-top:10px;font-size:15px}
+  .emblem{position:relative;width:min(380px,86vw);aspect-ratio:1;margin:36px auto 30px}
+  .emblem::before{content:"";position:absolute;inset:-8%;border-radius:50%;background:radial-gradient(circle,rgba(227,181,74,.35),transparent 65%);filter:blur(10px);animation:glow 4s ease-in-out infinite}
+  .emblem img{position:relative;display:block;width:100%;height:100%;object-fit:cover;animation:float 6s ease-in-out infinite;-webkit-mask:radial-gradient(circle,#000 58%,transparent 71%);mask:radial-gradient(circle,#000 58%,transparent 71%)}
+  @keyframes glow{50%{opacity:.55;transform:scale(1.05)}}
+  @keyframes float{50%{transform:translateY(-10px)}}
+  .ring{position:absolute;inset:0;border-radius:50%;border:1px dashed rgba(227,181,74,.35);animation:spin 40s linear infinite}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  .namecard{display:inline-block;padding:14px 26px;border:1px solid var(--gold3);border-radius:14px;background:linear-gradient(180deg,#1a1814,#111);box-shadow:0 10px 30px rgba(0,0,0,.4)}
+  .namecard b{font-family:'Cinzel',serif;font-size:clamp(20px,4.5vw,28px);display:block}
+  .namecard small{color:var(--muted);font-size:12px;letter-spacing:1px}
+  .tagline{margin:22px 0 26px;font-weight:500}
+
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-weight:700;border-radius:14px;padding:16px 26px;transition:transform .2s,box-shadow .2s;cursor:pointer}
+  .btn:active{transform:scale(.97)}
+  .btn-gold{background:var(--grad);color:#1a1205;box-shadow:0 8px 28px rgba(227,181,74,.35)}
+  .btn-gold:hover{transform:translateY(-2px);box-shadow:0 12px 36px rgba(227,181,74,.5)}
+  .btn svg{width:20px;height:20px}
+  .cta-main{width:100%;max-width:440px;font-size:17px}
+  .duo{display:grid;grid-template-columns:1fr 1fr;gap:14px;max-width:440px;margin:16px auto 0}
+  .ch{display:flex;flex-direction:column;align-items:center;gap:6px;padding:16px 10px;border-radius:14px;background:var(--card);border:1px solid var(--line);transition:.2s}
+  .ch svg{width:28px;height:28px}
+  .ch b{font-size:15px}.ch small{font-size:12px;color:var(--muted)}
+  .ch.wa{border-color:rgba(37,211,102,.4)} .ch.wa svg{color:var(--wa)}
+  .ch.tg{border-color:rgba(42,171,238,.4)} .ch.tg svg{color:var(--tg)}
+  .ch:hover{transform:translateY(-3px);background:var(--card2)}
+
+  /* STATS */
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:40px}
+  .stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 8px;text-align:center}
+  .stat b{font-size:clamp(18px,4vw,24px);display:block}
+  .stat small{font-size:11.5px;color:var(--muted)}
+
+  /* SECTIONS */
+  section{padding:56px 0}
+  .divider{height:1px;background:linear-gradient(90deg,transparent,var(--gold3),transparent);max-width:600px;margin:0 auto}
+  .head{text-align:center;margin-bottom:34px}
+  .head h3{font-size:clamp(24px,5vw,36px);font-weight:800}
+  .head p{color:var(--muted);margin-top:6px;font-size:14.5px}
+
+  .grid4{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+  .feat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;transition:.25s;position:relative;overflow:hidden}
+  .feat::after{content:"";position:absolute;left:0;top:0;height:3px;width:0;background:var(--grad);transition:.35s}
+  .feat:hover{transform:translateY(-4px);border-color:var(--gold3)}
+  .feat:hover::after{width:100%}
+  .ico{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;background:rgba(227,181,74,.1);border:1px solid rgba(227,181,74,.25);margin-bottom:14px}
+  .ico svg{width:22px;height:22px;color:var(--gold)}
+  .feat h4{font-size:16.5px;margin-bottom:4px}
+  .feat p{font-size:13.5px;color:var(--muted)}
+
+  .steps{max-width:720px;margin:0 auto;position:relative}
+  .steps::before{content:"";position:absolute;left:23px;top:10px;bottom:10px;width:2px;background:linear-gradient(var(--gold),transparent)}
+  .step{display:flex;gap:18px;padding:12px 0;position:relative}
+  .num{flex:none;width:48px;height:48px;border-radius:50%;display:grid;place-items:center;font-weight:800;color:#1a1205;background:var(--grad);box-shadow:0 0 0 6px var(--bg),0 0 20px rgba(227,181,74,.4)}
+  .step div h4{font-size:17px;margin-top:4px}
+  .step div p{font-size:14px;color:var(--muted)}
+
+  .guide{display:grid;grid-template-columns:260px 1fr;gap:30px;align-items:center;background:linear-gradient(135deg,#17150f,#111113);border:1px solid var(--line);border-radius:22px;padding:30px}
+  .guide .pic{aspect-ratio:1;border-radius:18px;background:radial-gradient(circle at 50% 40%,#2a2210,#0d0d0e 70%);border:1px solid var(--gold3);display:grid;place-items:center;padding:0;overflow:hidden}
+  .guide .pic img{width:100%;height:100%;object-fit:cover;display:block}
+  .guide h4{font-family:'Cinzel',serif;font-size:26px}
+  .guide .role{color:var(--gold);font-size:13px;letter-spacing:2px;text-transform:uppercase;margin-bottom:12px}
+  .guide p{color:var(--muted);font-size:14.5px;margin-bottom:10px}
+  .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+  .tags span{font-size:12px;padding:6px 12px;border-radius:99px;background:rgba(227,181,74,.08);border:1px solid rgba(227,181,74,.25);color:var(--gold2)}
+
+  .faq{max-width:760px;margin:0 auto;display:flex;flex-direction:column;gap:12px}
+  details{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:border-color .2s}
+  details[open]{border-color:var(--gold3)}
+  summary{list-style:none;cursor:pointer;padding:18px 20px;font-weight:600;display:flex;justify-content:space-between;align-items:center;gap:12px}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";font-size:22px;color:var(--gold);transition:transform .25s}
+  details[open] summary::after{transform:rotate(45deg)}
+  details p{padding:0 20px 18px;color:var(--muted);font-size:14px}
+
+  .safety{max-width:760px;margin:0 auto;border:1px solid rgba(227,181,74,.35);background:rgba(227,181,74,.05);border-radius:18px;padding:24px}
+  .safety h4{display:flex;align-items:center;gap:10px;color:var(--gold2);margin-bottom:12px;font-size:17px}
+  .safety ul{list-style:none;display:grid;gap:8px}
+  .safety li{font-size:14px;color:var(--muted);padding-left:24px;position:relative}
+  .safety li::before{content:"✓";position:absolute;left:0;color:var(--gold);font-weight:700}
+
+  .contact{text-align:center;background:linear-gradient(180deg,#16140f,#0e0e0f);border:1px solid var(--line);border-radius:24px;padding:40px 22px}
+  .contact h3{font-size:clamp(24px,5vw,34px);font-weight:800}
+  .contact .who{font-family:'Cinzel',serif;font-size:20px;margin:10px 0 4px}
+  .contact .num-line{color:var(--muted);margin-bottom:24px}
+  .contact .row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+  .btn-wa{background:var(--wa);color:#04210f}
+  .btn-tg{background:var(--tg);color:#04182a}
+  .btn-wa:hover,.btn-tg:hover{transform:translateY(-2px);filter:brightness(1.08)}
+
+  footer{text-align:center;padding:34px 20px 100px;color:var(--muted);font-size:13px;border-top:1px solid var(--line);margin-top:40px}
+
+  .float-wa{position:fixed;right:18px;bottom:18px;z-index:60;width:58px;height:58px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 8px 24px rgba(37,211,102,.45)}
+  .float-wa svg{width:30px;height:30px;color:#fff}
+  .float-wa::before{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid var(--wa);animation:ping 2s infinite}
+  @keyframes ping{to{transform:scale(1.6);opacity:0}}
+
+  .reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+  .reveal.show{opacity:1;transform:none}
+
+  /* gold shimmer on main CTA */
+  .btn-gold{position:relative;overflow:hidden}
+  .btn-gold::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);animation:shine 3.2s ease-in-out infinite}
+  @keyframes shine{0%,60%{left:-60%}100%{left:130%}}
+
+  /* scrolling value strip */
+  .ticker{overflow:hidden;border-block:1px solid var(--line);background:#0f0e0c;padding:12px 0;margin-top:44px;-webkit-mask:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);mask:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+  .ticker div{display:flex;gap:34px;width:max-content;animation:slide 26s linear infinite}
+  .ticker span{font-size:13px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:var(--gold2);white-space:nowrap}
+  .ticker span::before{content:"✦";margin-right:34px;color:var(--gold3)}
+  @keyframes slide{to{transform:translateX(-50%)}}
+
+  /* mobile bottom action bar */
+  .mbar{display:none}
+
+  /* scroll progress */
+  .progress{position:fixed;top:0;left:0;height:3px;width:0;z-index:80;background:var(--grad);box-shadow:0 0 10px rgba(227,181,74,.7)}
+
+  /* gold particles behind hero */
+  #sparks{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:-1}
+  .hero{position:relative;isolation:isolate}
+
+  /* section label */
+  .label{display:inline-flex;align-items:center;gap:10px;font-size:11px;font-weight:600;letter-spacing:3px;text-transform:uppercase;color:var(--gold);margin-bottom:10px}
+  .label::before,.label::after{content:"";width:26px;height:1px;background:linear-gradient(90deg,transparent,var(--gold))}
+  .label::after{transform:scaleX(-1)}
+
+  /* gradient-border cards */
+  .feat,.guide,.contact,.cta-band{background:
+      linear-gradient(var(--card),var(--card)) padding-box,
+      linear-gradient(145deg,rgba(247,217,139,.45),rgba(42,39,34,.6) 40%,rgba(168,123,34,.35)) border-box;
+    border:1px solid transparent}
+  .guide,.contact{background:
+      linear-gradient(135deg,#17150f,#101012) padding-box,
+      linear-gradient(145deg,rgba(247,217,139,.55),rgba(42,39,34,.6) 45%,rgba(168,123,34,.45)) border-box}
+  .feat:hover{box-shadow:0 14px 34px rgba(0,0,0,.45),0 0 0 1px rgba(227,181,74,.25)}
+  .feat .ico{transition:transform .3s}
+  .feat:hover .ico{transform:rotate(-8deg) scale(1.08)}
+
+  /* ===== BORDER LIGHTING ===== */
+  @property --a{syntax:'<angle>';inherits:false;initial-value:0deg}
+  .feat,.guide,.contact,.cta-band,.namecard,.stat,.ch,.safety,details{
+    --base:var(--card);
+    border:1.5px solid transparent;
+    background:
+      linear-gradient(var(--base),var(--base)) padding-box,
+      conic-gradient(from var(--a),rgba(168,123,34,.25) 0deg,rgba(168,123,34,.25) 250deg,#f7d98b 300deg,#fff6d6 315deg,#e3b54a 330deg,rgba(168,123,34,.25) 360deg) border-box;
+    animation:spinA 5s linear infinite;
+    box-shadow:0 0 0 0 transparent,0 10px 30px rgba(0,0,0,.35),0 0 22px rgba(227,181,74,.08);
+  }
+  .guide,.contact{--base:#131210}
+  .namecard{--base:#141210;animation-duration:4s}
+  .stat,.ch{animation-duration:6s}
+  .ch.wa{background:linear-gradient(var(--card),var(--card)) padding-box,conic-gradient(from var(--a),rgba(37,211,102,.25) 0deg,rgba(37,211,102,.25) 250deg,#7dffb0 315deg,rgba(37,211,102,.25) 360deg) border-box}
+  .ch.tg{background:linear-gradient(var(--card),var(--card)) padding-box,conic-gradient(from var(--a),rgba(42,171,238,.25) 0deg,rgba(42,171,238,.25) 250deg,#8fd8ff 315deg,rgba(42,171,238,.25) 360deg) border-box}
+  /* stagger so lights don't move in sync */
+  .grid4 .feat:nth-child(2),.stats .stat:nth-child(2),details:nth-child(2){animation-delay:-1.2s}
+  .grid4 .feat:nth-child(3),.stats .stat:nth-child(3),details:nth-child(3){animation-delay:-2.4s}
+  .grid4 .feat:nth-child(4),details:nth-child(4){animation-delay:-3.6s}
+  details:nth-child(5){animation-delay:-4.4s}
+  .ch.tg{animation-delay:-3s}
+  @keyframes spinA{to{--a:360deg}}
+  .feat:hover,.guide:hover,.contact:hover,.cta-band:hover,details[open],.stat:hover,.ch:hover{
+    box-shadow:0 14px 36px rgba(0,0,0,.45),0 0 26px rgba(227,181,74,.28),inset 0 0 18px rgba(227,181,74,.06);
+    animation-duration:2.2s}
+  .feat:hover{border-color:transparent}
+  details[open]{border-color:transparent}
+
+  /* glowing light ring around hero logo */
+  .ring{border:none!important;animation:none!important;inset:3%!important;z-index:2;pointer-events:none;
+    background:conic-gradient(from var(--a),rgba(227,181,74,.28) 0deg,rgba(227,181,74,.28) 180deg,rgba(247,217,139,.95) 290deg,#fff 315deg,rgba(227,181,74,.95) 340deg,rgba(227,181,74,.28) 360deg);
+    -webkit-mask:radial-gradient(circle closest-side,transparent 96%,#000 97%,#000 99%,transparent 100%);
+            mask:radial-gradient(circle closest-side,transparent 96%,#000 97%,#000 99%,transparent 100%);
+    filter:drop-shadow(0 0 6px rgba(247,217,139,.9));animation:spinA 4s linear infinite!important}
+
+  /* glow pulse on the main gold buttons */
+  .btn-gold{animation:btnGlow 2.6s ease-in-out infinite}
+  @keyframes btnGlow{0%,100%{box-shadow:0 8px 28px rgba(227,181,74,.35)}50%{box-shadow:0 8px 40px rgba(227,181,74,.65),0 0 0 4px rgba(227,181,74,.12)}}
+
+  /* header bottom light line */
+  nav::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:1px;background:linear-gradient(90deg,transparent,#f7d98b,transparent);background-size:40% 100%;background-repeat:no-repeat;animation:navLine 5s linear infinite}
+  @keyframes navLine{from{background-position:-40% 0}to{background-position:140% 0}}
+
+  /* ===== GLOW LIGHTING v3 ===== */
+  /* card = transparent shell; ::before = blurred outer glow; ::after = card body + lit border */
+  .feat,.guide,.contact,.cta-band,.namecard,.stat,.ch,.safety,details{
+    position:relative;overflow:visible;isolation:isolate;
+    --l1:#f7d98b;--l2:#fff4cf;--lb:rgba(168,123,34,.22);
+    --ringbg:conic-gradient(from var(--a),var(--lb) 0deg,var(--lb) 95deg,var(--l1) 125deg,var(--l2) 135deg,var(--l1) 145deg,var(--lb) 175deg,var(--lb) 275deg,var(--l1) 305deg,var(--l2) 315deg,var(--l1) 325deg,var(--lb) 355deg);
+    background:none!important;border:1.5px solid transparent!important;
+    box-shadow:0 18px 40px -12px rgba(0,0,0,.75),0 4px 12px rgba(0,0,0,.4);
+  }
+  .feat::after,.guide::after,.contact::after,.cta-band::after,.namecard::after,.stat::after,.ch::after,.safety::after,details::after{
+    content:"";display:block;position:absolute;inset:-1.5px;width:auto;height:auto;border-radius:inherit;z-index:-1;pointer-events:none;
+    border:1.5px solid transparent;
+    background:
+      linear-gradient(180deg,rgba(255,255,255,.04),rgba(255,255,255,0) 45%) padding-box,
+      radial-gradient(120% 80% at 50% 0%,rgba(227,181,74,.07),transparent 60%) padding-box,
+      linear-gradient(var(--base),var(--base)) padding-box,
+      var(--ringbg) border-box;
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.06);
+    animation:inherit;
+  }
+  .feat::before,.guide::before,.contact::before,.cta-band::before,.namecard::before,.stat::before,.ch::before,.safety::before,details::before{
+    content:"";position:absolute;inset:-2px;width:auto;height:auto;border-radius:inherit;z-index:-2;pointer-events:none;
+    background:conic-gradient(from var(--a),transparent 0deg,transparent 105deg,var(--l1) 135deg,transparent 165deg,transparent 285deg,var(--l1) 315deg,transparent 345deg);
+    filter:blur(10px);opacity:.6;animation:inherit;transition:opacity .3s,filter .3s;
+  }
+  .feat:hover::before,.guide:hover::before,.contact:hover::before,.cta-band:hover::before,.stat:hover::before,.ch:hover::before,details[open]::before{opacity:1;filter:blur(14px)}
+  .feat:hover,.guide:hover,.contact:hover,.cta-band:hover,details[open],.stat:hover,.ch:hover{
+    box-shadow:0 24px 50px -12px rgba(0,0,0,.85),0 0 28px rgba(227,181,74,.18);transform:translateY(-3px)}
+  .ch.wa{--l1:#4dff95;--l2:#d6ffe6;--lb:rgba(37,211,102,.28)}
+  .ch.tg{--l1:#55c6ff;--l2:#e0f5ff;--lb:rgba(42,171,238,.28)}
+  .ch:hover{box-shadow:0 24px 50px -12px rgba(0,0,0,.85),0 0 24px color-mix(in srgb,var(--l1) 30%,transparent)}
+  details summary{position:relative}
+  .safety{--base:#15130e}
+  .faq{gap:14px}
+
+  /* hero logo: brighter halo + light rays */
+  .emblem::before{background:radial-gradient(circle,rgba(247,217,139,.45),rgba(227,181,74,.12) 45%,transparent 68%)!important;filter:blur(14px)!important}
+  .emblem::after{content:"";position:absolute;inset:-14%;z-index:-1;border-radius:50%;pointer-events:none;
+    background:repeating-conic-gradient(from var(--a),rgba(247,217,139,.10) 0deg 4deg,transparent 4deg 18deg);
+    -webkit-mask:radial-gradient(circle,#000 30%,transparent 70%);mask:radial-gradient(circle,#000 30%,transparent 70%);
+    animation:spinA 30s linear infinite}
+  .ring{filter:drop-shadow(0 0 4px #fff3c4) drop-shadow(0 0 12px rgba(247,217,139,.9))!important}
+
+  /* headings with soft glow */
+  .head h3,.hero h1,.contact h3,.cta-band h3{filter:drop-shadow(0 0 18px rgba(227,181,74,.28))}
+
+  /* nav shadow */
+  nav{box-shadow:0 10px 30px -10px rgba(0,0,0,.8)}
+
+  /* ===== LOGO IN A GOLD CIRCLE ===== */
+  .disc{position:absolute;inset:7%;border-radius:50%;border:5px solid transparent;display:grid;place-items:center;overflow:hidden;
+    background:
+      radial-gradient(circle at 50% 32%,#221b0b 0%,#0a0908 55%,#050506 75%) padding-box,
+      conic-gradient(from 210deg,#8a6116,#f7d98b,#fff3c4,#e3b54a,#8a6116,#e3b54a,#fff3c4,#f7d98b,#8a6116) border-box;
+    box-shadow:0 0 0 2px #0b0b0c,0 0 0 3.5px rgba(227,181,74,.55),0 24px 60px rgba(0,0,0,.75),0 0 46px rgba(227,181,74,.35),
+               inset 0 0 0 1px rgba(255,243,196,.25),inset 0 -18px 40px rgba(0,0,0,.65),inset 0 10px 30px rgba(247,217,139,.08);
+    animation:float 6s ease-in-out infinite}
+  .disc::after{content:"";position:absolute;inset:4%;border-radius:50%;border:1px solid rgba(247,217,139,.22);pointer-events:none}
+  .disc::before{content:"";position:absolute;inset:0;border-radius:50%;pointer-events:none;z-index:2;
+    background:linear-gradient(160deg,rgba(255,255,255,.14),rgba(255,255,255,0) 35%)}
+  .emblem .disc img{position:static;width:86%;height:86%;object-fit:contain;animation:none;
+    -webkit-mask:radial-gradient(circle closest-side,#000 86%,transparent 100%);mask:radial-gradient(circle closest-side,#000 86%,transparent 100%)}
+  /* header logo round */
+  .brand img{border-radius:50%!important;box-shadow:0 0 0 1.5px #e3b54a,0 0 0 3px #0b0b0c,0 0 0 4px rgba(227,181,74,.4),0 0 14px rgba(227,181,74,.35)!important}
+  /* guide section logo round */
+  .guide .pic{border-radius:50%!important;border:none!important;background:none!important;overflow:visible!important;position:relative}
+  .guide .pic .disc{inset:4%;animation:none}
+  .guide .pic .disc img{width:86%;height:86%;object-fit:contain;-webkit-mask:radial-gradient(circle closest-side,#000 86%,transparent 100%);mask:radial-gradient(circle closest-side,#000 86%,transparent 100%)}
+
+  /* ===== SERVICES ===== */
+  .svc-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+  .svc{padding-top:26px}
+  .svc .free{position:absolute;top:12px;right:12px;font-size:10.5px;font-weight:800;letter-spacing:1.5px;color:#04210f;
+    background:linear-gradient(135deg,#7dffb0,#25d366);padding:4px 9px;border-radius:99px;box-shadow:0 0 14px rgba(37,211,102,.45)}
+  .svc h4{letter-spacing:.3px}
+  .svc-grid .svc:nth-child(2){animation-delay:-.7s}.svc-grid .svc:nth-child(3){animation-delay:-1.4s}
+  .svc-grid .svc:nth-child(4){animation-delay:-2.1s}.svc-grid .svc:nth-child(5){animation-delay:-2.8s}
+  .svc-grid .svc:nth-child(6){animation-delay:-3.5s}.svc-grid .svc:nth-child(7){animation-delay:-4.2s}.svc-grid .svc:nth-child(8){animation-delay:-4.6s}
+  @media (max-width:899px){.svc-grid{grid-template-columns:repeat(2,1fr);gap:12px}}
+  @media (max-width:720px){.svc{padding:22px 14px 16px}.svc .free{top:10px;right:10px;font-size:9.5px;padding:3px 8px}}
+
+  /* ===== THANK YOU ===== */
+  .thanks{max-width:560px;margin:0 auto 28px;padding:24px 18px;border-radius:20px;
+    background:radial-gradient(120% 100% at 50% 0%,rgba(227,181,74,.12),transparent 70%);border:1px solid rgba(227,181,74,.25)}
+  .thanks .heart{font-size:30px;color:#ff4d6d;filter:drop-shadow(0 0 12px rgba(255,77,109,.7));animation:beat 1.4s ease-in-out infinite;line-height:1;margin-bottom:8px}
+  @keyframes beat{0%,100%{transform:scale(1)}15%{transform:scale(1.25)}30%{transform:scale(1)}45%{transform:scale(1.15)}}
+  .thanks .t1{font-size:clamp(17px,4.4vw,22px);font-weight:700;line-height:1.3}
+  .thanks .t2{color:var(--text);margin-top:4px;font-size:15px}
+  .thanks .t3{color:var(--muted);margin-top:8px;font-size:13px;letter-spacing:.5px}
+  .thanks .t3 b{color:var(--gold2)}
+
+  /* ===== INSTALL ===== */
+  .navr{display:flex;align-items:center;gap:8px}
+  .install{display:inline-flex;align-items:center;gap:6px;font:700 12px 'Poppins',sans-serif;color:#1a1205;background:var(--grad);
+    border:none;border-radius:99px;padding:7px 12px;cursor:pointer;box-shadow:0 0 0 1px rgba(255,243,196,.4),0 0 16px rgba(227,181,74,.45);
+    animation:btnGlow 2.6s ease-in-out infinite}
+  .install svg{width:14px;height:14px}
+  .install:active{transform:scale(.95)}
+  .installed .install{display:none}
+  @media (max-width:420px){.navr .pill{display:none}.installed .navr .pill{display:flex}}
+  .sheet{position:fixed;inset:0;z-index:100;background:rgba(0,0,0,.6);backdrop-filter:blur(4px);display:flex;align-items:flex-end;justify-content:center;
+    opacity:0;pointer-events:none;transition:opacity .25s}
+  .sheet.on{opacity:1;pointer-events:auto}
+  .sheet-box{position:relative;width:100%;max-width:440px;margin:12px;padding:26px 22px calc(22px + env(safe-area-inset-bottom));border-radius:22px;text-align:center;
+    background:linear-gradient(#141210,#141210) padding-box,linear-gradient(145deg,#f7d98b,#2a2722 45%,#a87b22) border-box;border:1.5px solid transparent;
+    box-shadow:0 -10px 50px rgba(0,0,0,.6),0 0 40px rgba(227,181,74,.18);transform:translateY(30px);transition:transform .3s}
+  .sheet.on .sheet-box{transform:none}
+  .sheet-box img{width:64px;height:64px;border-radius:50%;box-shadow:0 0 0 2px #e3b54a,0 0 18px rgba(227,181,74,.5);margin-bottom:10px}
+  .sheet-box h4{font-size:20px;font-weight:800}
+  .sheet-box .sub{color:var(--muted);font-size:13.5px;margin:4px 0 16px}
+  .sheet-box ol{list-style:none;text-align:left;display:grid;gap:10px;margin-bottom:18px;counter-reset:s}
+  .sheet-box li{counter-increment:s;display:flex;gap:12px;align-items:center;background:rgba(255,255,255,.03);border:1px solid var(--line);border-radius:12px;padding:10px 12px;font-size:14px}
+  .sheet-box li::before{content:counter(s);flex:none;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:13px;color:#1a1205;background:var(--grad)}
+  .sheet-box li b{color:var(--gold2)}
+  .sheet-x{position:absolute;top:10px;right:12px;background:none;border:none;color:var(--muted);font-size:26px;cursor:pointer;line-height:1}
+
+  /* ===== PERSONAL TELEGRAM ===== */
+  .tg-handle{color:#55c6ff;font-weight:600;border-bottom:1px dashed rgba(85,198,255,.5)}
+  .contact .num-line{line-height:1.9}
+  .btn-tg-dm{color:#bfe9ff;background:rgba(42,171,238,.08);border:1.5px solid rgba(42,171,238,.6);box-shadow:0 0 18px rgba(42,171,238,.2)}
+  .btn-tg-dm:hover{transform:translateY(-2px);background:rgba(42,171,238,.16)}
+  .btn-tg-dm svg{color:#2aabee}
+  .tg-chip{display:inline-flex;align-items:center;gap:8px;margin-top:16px;padding:9px 16px;border-radius:99px;font-weight:600;font-size:13.5px;
+    color:#bfe9ff;background:rgba(42,171,238,.1);border:1px solid rgba(42,171,238,.45);box-shadow:0 0 16px rgba(42,171,238,.18);transition:.2s}
+  .tg-chip:hover{background:rgba(42,171,238,.2);transform:translateY(-2px)}
+  .tg-chip svg{width:16px;height:16px;color:#2aabee}
+  @media (max-width:720px){.btn-tg-dm{font-size:14.5px}}
+  /* hover + tap colour change */
+  .btn-tg-dm{transition:background .25s,color .25s,border-color .25s,box-shadow .25s,transform .15s}
+  .btn-tg-dm:hover,.btn-tg-dm:focus-visible{background:#2aabee;color:#04182a;border-color:#8fd8ff;box-shadow:0 0 0 4px rgba(42,171,238,.18),0 10px 30px rgba(42,171,238,.45)}
+  .btn-tg-dm:hover svg,.btn-tg-dm:focus-visible svg{color:#04182a}
+  .btn-tg-dm:active{background:#1786c4;color:#fff;border-color:#2aabee;transform:scale(.96);box-shadow:0 0 0 6px rgba(42,171,238,.25),0 0 30px rgba(42,171,238,.6)}
+  .btn-tg-dm:active svg{color:#fff}
+  .tg-chip{transition:background .25s,color .25s,transform .15s,box-shadow .25s}
+  .tg-chip:hover{background:#2aabee;color:#04182a;box-shadow:0 0 22px rgba(42,171,238,.5)}
+  .tg-chip:hover svg{color:#04182a}
+  .tg-chip:active{background:#1786c4;color:#fff;transform:scale(.95)}
+  .tg-chip:active svg{color:#fff}
+  .tg-handle{transition:color .2s}
+  .tg-handle:hover,.tg-handle:active{color:#fff;border-bottom-style:solid}
+  /* tap feedback on the solid buttons too */
+  .btn-wa,.btn-tg{transition:filter .2s,transform .15s,box-shadow .25s}
+  .btn-wa:active{background:#1da851;color:#fff;transform:scale(.96);box-shadow:0 0 0 6px rgba(37,211,102,.25)}
+  .btn-tg:active{background:#1786c4;color:#fff;transform:scale(.96);box-shadow:0 0 0 6px rgba(42,171,238,.25)}
+  .btn-gold:active{filter:brightness(1.15);transform:scale(.96)}
+  .mbar a{transition:transform .15s,filter .2s}
+  .mbar a:active{transform:scale(.95);filter:brightness(.85)}
+
+  /* verified badge */
+  .verified{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:600;color:#1a1205;background:var(--grad);padding:4px 10px;border-radius:99px;margin-bottom:10px}
+  .verified svg{width:14px;height:14px}
+
+  /* CTA band */
+  .cta-band{border-radius:22px;padding:30px 24px;display:flex;align-items:center;justify-content:space-between;gap:20px;position:relative;overflow:hidden}
+  .cta-band::before{content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,rgba(227,181,74,.25),transparent 70%)}
+  .cta-band h3{font-size:clamp(20px,4.4vw,28px);font-weight:800;line-height:1.2}
+  .cta-band p{color:var(--muted);font-size:14px;margin-top:6px}
+  .cta-band .btn{flex:none}
+
+  /* share */
+  .share{margin-top:18px;background:transparent;border:1px solid var(--line);color:var(--gold2);font:600 13.5px 'Poppins',sans-serif;padding:11px 18px;border-radius:12px;display:inline-flex;align-items:center;gap:8px;cursor:pointer;transition:.2s}
+  .share:hover{border-color:var(--gold3);background:rgba(227,181,74,.06)}
+  .share svg{width:16px;height:16px}
+  .toast{position:fixed;left:50%;bottom:90px;transform:translate(-50%,20px);opacity:0;background:#1d1b16;border:1px solid var(--gold3);color:var(--gold2);padding:10px 18px;border-radius:99px;font-size:13.5px;z-index:90;transition:.3s;pointer-events:none}
+  .toast.on{opacity:1;transform:translate(-50%,0)}
+
+  /* faq number */
+  summary span{display:flex;gap:12px;align-items:center}
+  summary em{font-style:normal;font-size:12px;color:var(--gold);border:1px solid var(--gold3);border-radius:8px;padding:2px 7px;flex:none}
+
+  /* ---------- TABLET ---------- */
+  @media (min-width:900px){
+    .grid4{grid-template-columns:repeat(4,1fr)}
+  }
+  @media (max-width:899px){
+    .grid4{grid-template-columns:repeat(2,1fr)}
+  }
+
+  /* ---------- MOBILE ---------- */
+  @media (max-width:720px){
+    .wrap{padding:0 16px}
+    nav .wrap{height:58px}
+    .brand img{width:34px;height:34px;border-radius:8px}
+    .brand b{font-size:15px}
+    .brand small{font-size:9.5px;letter-spacing:1.2px}
+    .pill{padding:5px 10px;font-size:10.5px}
+
+    .hero{padding:34px 16px 24px}
+    .eyebrow{font-size:10.5px;letter-spacing:2.5px;margin-bottom:16px}
+    .hero h2{margin-top:10px}
+    .hero p.sub{font-size:13.5px}
+    .emblem{width:min(300px,80vw);margin:18px auto 14px}
+    .namecard{display:block;padding:14px 16px}
+    .namecard small{font-size:10.5px;letter-spacing:.6px}
+    .tagline{margin:18px 0 20px;font-size:15px}
+    .btn{padding:15px 20px}
+    .cta-main{font-size:16px}
+    .duo{gap:10px}
+    .ch{padding:14px 8px}
+    .stats{gap:8px;margin-top:26px}
+    .stat{padding:12px 4px;border-radius:12px}
+    .stat small{font-size:10.5px}
+    .ticker{margin-top:30px}
+
+    section{padding:40px 0}
+    .head{margin-bottom:24px}
+    .head p{font-size:13.5px}
+
+    .grid4{gap:10px}
+    .feat{padding:16px 14px;border-radius:14px}
+    .ico{width:40px;height:40px;margin-bottom:10px;border-radius:10px}
+    .ico svg{width:20px;height:20px}
+    .feat h4{font-size:14.5px;line-height:1.3}
+    .feat p{font-size:12.5px;line-height:1.5}
+
+    .steps::before{left:19px}
+    .step{gap:14px;padding:10px 0}
+    .num{width:40px;height:40px;font-size:15px}
+    .step div h4{font-size:15.5px;margin-top:2px}
+    .step div p{font-size:13px}
+
+    .guide{grid-template-columns:1fr;text-align:center;padding:22px 18px;gap:18px;border-radius:18px}
+    .guide .pic{max-width:190px;width:100%;margin:0 auto;padding:0}
+    .guide h4{font-size:22px}
+    .guide p{font-size:13.5px}
+    .tags{justify-content:center}
+
+    summary{padding:15px 16px;font-size:14.5px}
+    details p{padding:0 16px 16px;font-size:13.5px}
+
+    .safety{padding:18px 16px}
+    .safety li{font-size:13px}
+
+    .contact{padding:30px 16px;border-radius:18px}
+    .contact .row{flex-direction:column}
+    .contact .row .btn{width:100%}
+    .cta-band{flex-direction:column;text-align:center;padding:26px 18px;border-radius:18px}
+    .cta-band .btn{width:100%}
+    .label{font-size:10px;letter-spacing:2.5px}
+    summary em{font-size:11px}
+
+    footer{padding:28px 16px calc(96px + env(safe-area-inset-bottom))}
+
+    /* swap floating button for a bottom bar */
+    .float-wa{display:none}
+    .mbar{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:70;
+      padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(11,11,12,.92);backdrop-filter:blur(12px);border-top:1px solid var(--line);
+      transform:translateY(110%);transition:transform .35s ease}
+    .mbar.on{transform:none}
+    .mbar a{display:flex;align-items:center;justify-content:center;gap:8px;padding:13px 8px;border-radius:12px;font-weight:700;font-size:14.5px}
+    .mbar svg{width:19px;height:19px}
+    .mbar .w{background:var(--wa);color:#04210f}
+    .mbar .t{background:var(--tg);color:#04182a}
+  }
+
+  /* very small phones */
+  @media (max-width:360px){
+    .brand small{display:none}
+    .grid4{grid-template-columns:1fr}
+    .stat b{font-size:17px}
+    .duo{grid-template-columns:1fr 1fr}
+    .ch small{display:none}
+  }
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<!-- Reusable eagle emblem -->
+<svg width="0" height="0" style="position:absolute">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbe7a6"/><stop offset=".5" stop-color="#e3b54a"/><stop offset="1" stop-color="#8a6116"/>
+    </linearGradient>
+    <symbol id="eagle" viewBox="0 0 200 200">
+      <circle cx="100" cy="100" r="92" fill="none" stroke="url(#g1)" stroke-width="5"/>
+      <circle cx="100" cy="100" r="82" fill="none" stroke="url(#g1)" stroke-width="1.2" opacity=".6"/>
+      <!-- left wing -->
+      <path fill="url(#g1)" d="M92 92 C70 70 45 62 22 66 C38 70 46 76 52 82 C38 80 28 82 18 88 C34 88 44 92 52 98 C40 98 30 102 22 110 C40 106 56 108 70 114 C60 118 52 124 46 132 C62 124 78 120 92 120 Z"/>
+      <!-- right wing -->
+      <path fill="url(#g1)" d="M108 92 C130 70 155 62 178 66 C162 70 154 76 148 82 C162 80 172 82 182 88 C166 88 156 92 148 98 C160 98 170 102 178 110 C160 106 144 108 130 114 C140 118 148 124 154 132 C138 124 122 120 108 120 Z"/>
+      <!-- body -->
+      <path fill="url(#g1)" d="M100 70 C112 70 118 80 116 92 L114 126 L122 150 L108 142 L100 160 L92 142 L78 150 L86 126 L84 92 C82 80 88 70 100 70 Z"/>
+      <!-- head -->
+      <path fill="#0b0b0c" d="M100 76 C107 76 111 82 110 88 L104 92 L100 98 L96 92 L90 88 C89 82 93 76 100 76 Z"/>
+      <circle cx="104" cy="84" r="2.2" fill="url(#g1)"/>
+      <path fill="url(#g1)" d="M100 90 L106 94 L100 104 Z"/>
+    </symbol>
+  </defs>
+</svg>
+
+<div class="progress" id="progress"></div>
+
+<nav>
+  <div class="wrap">
+    <a href="#top" class="brand">
+      <img src="img/logo-160.jpg" alt="The Team Eagle logo" width="40" height="40">
+      <span><b class="gold">THE TEAM EAGLE</b><small>Official Community</small></span>
+    </a>
+    <div class="navr">
+      <button class="install" id="installBtn" type="button" aria-label="Install app">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+        <span>Install</span>
+      </button>
+      <span class="pill"><i></i>Online</span>
+    </div>
+  </div>
+</nav>
+
+<header class="hero wrap" id="top">
+  <canvas id="sparks"></canvas>
+  <span class="eyebrow">Welcome to</span>
+  <h1 class="serif gold">THE TEAM EAGLE</h1>
+  <h2>Your Digital Journey Starts Here</h2>
+  <p class="sub">सही जानकारी • बेहतर मार्गदर्शन • मज़बूत टीम सपोर्ट</p>
+
+  <div class="emblem">
+    <div class="ring"></div>
+    <div class="disc"><img src="img/logo-600.jpg" alt="THE TEAM EAGLE – Official Channel" width="380" height="380" fetchpriority="high"></div>
+  </div>
+
+  <div class="namecard">
+    <b class="gold">DIGITAL MP KASHYAP</b>
+    <small>YOUR TEAM GUIDE &amp; COMMUNITY SUPPORT</small>
+  </div>
+
+  <p class="tagline">Start with knowledge. Grow with guidance.</p>
+
+  <a class="btn btn-gold cta-main" href="https://t.me/+cOr6XJhByYVmODg1" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+    JOIN OUR TEAM
+  </a>
+
+  <div class="duo">
+    <a class="ch wa" href="https://wa.me/919634578053?text=Hello%20Digital%20MP%20Kashyap%2C%20mujhe%20work%20ke%20baare%20mein%20jaankari%20chahiye." target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.2-.4-4.5-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg>
+      <b>WhatsApp</b><small>Direct Support</small>
+    </a>
+    <a class="ch tg" href="https://t.me/+cOr6XJhByYVmODg1" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2l-11 6.9-4.7-1.5c-1-.3-1-1 .2-1.5L20.5 3c.9-.3 1.6.2 1.4 1.3z"/></svg>
+      <b>Telegram</b><small>Join Community</small>
+    </a>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><b class="gold">24×7</b><small>Community Chat</small></div>
+    <div class="stat"><b class="gold">Daily</b><small>Updates &amp; Tips</small></div>
+    <div class="stat"><b class="gold">1-on-1</b><small>Guidance</small></div>
+  </div>
+</header>
+
+<div class="ticker" aria-hidden="true">
+  <div>
+    <span>Free Ads Setup</span><span>Right Information</span><span>Honest Guidance</span><span>Strong Community</span><span>Hindi Support</span><span>Daily Updates</span><span>Team Eagle</span>
+    <span>Free Ads Setup</span><span>Right Information</span><span>Honest Guidance</span><span>Strong Community</span><span>Hindi Support</span><span>Daily Updates</span><span>Team Eagle</span>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<section class="wrap">
+  <div class="head reveal">
+    <span class="label">Our Strength</span>
+    <h3 class="gold">Why Choose Our Team?</h3>
+    <p>हम आपको सही दिशा और भरोसेमंद समुदाय देते हैं</p>
+  </div>
+  <div class="grid4">
+    <div class="feat reveal">
+      <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></div>
+      <h4>Learning Support</h4><p>Step-by-step guidance, आसान भाषा में समझाया गया।</p>
+    </div>
+    <div class="feat reveal">
+      <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+      <h4>Team Community</h4><p>एक जैसी सोच वाले लोगों से जुड़ें और साथ सीखें।</p>
+    </div>
+    <div class="feat reveal">
+      <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1v-6h3zM3 19a2 2 0 0 0 2 2h1v-6H3z"/></svg></div>
+      <h4>Member Support</h4><p>सवाल हो तो सीधे WhatsApp पर पूछें — जल्दी जवाब।</p>
+    </div>
+    <div class="feat reveal">
+      <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+      <h4>Honest Guidance</h4><p>कोई झूठे वादे नहीं — सिर्फ़ सही और साफ़ जानकारी।</p>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<section class="wrap" id="services">
+  <div class="head reveal">
+    <span class="label">100% Free</span>
+    <h3 class="gold">Our Services</h3>
+    <p>सब कुछ <b class="gold">100% FREE</b> — The Team Eagle की तरफ़ से</p>
+  </div>
+  <div class="svc-grid">
+    <div class="feat svc reveal">
+      <span class="free">FREE</span>
+      <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 15c0-4 2-8 4.5-8S12 12 12 12s2-5 4.5-5S21 11 21 15c0 2-1 3-2.5 3S15 15 12 12c-3 3-4.5 6-6.5 6S3 17 3 15z"/></svg></div>
+      <h4>META AD SETUP</h4><p>Facebook &amp; Instagram ads का पूरा setup — बिल्कुल फ़्री।</p>
+    </div>
+    <div class="feat svc reveal">
+      <span class="free">FREE</span>
+      <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.2c0-.7-.1-1.3-.2-1.9H12v3.6h5.1a4.4 4.4 0 0 1-1.9 2.9v2.4h3.1c1.7-1.6 2.7-4 2.7-7z"/><path d="M12 21c2.6 0 4.7-.9 6.3-2.3l-3.1-2.4c-.9.6-1.9.9-3.2.9-2.5 0-4.6-1.7-5.3-3.9H3.5v2.5A9 9 0 0 0 12 21z"/><path d="M6.7 13.3a5.4 5.4 0 0 1 0-3.4V7.4H3.5a9 9 0 0 0 0 8.1z"/><path d="M12 6.6c1.4 0 2.6.5 3.6 1.4l2.7-2.7A9 9 0 0 0 3.5 7.4l3.2 2.5C7.4 7.9 9.5 6.6 12 6.6z"/></svg></div>
+      <h4>GOOGLE ADS SETUP</h4><p>Google Search &amp; YouTube ads setup में पूरी मदद।</p>
+    </div>
+    <div class="feat svc reveal">
+      <span class="free">FREE</span>
+      <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.5 4.5 2.8 11.7c-1 .4-1 1.1-.2 1.4l4.7 1.5 1.8 5.6c.2.6.4.8.9.8.4 0 .6-.2.9-.5l2.3-2.2 4.7 3.5c.9.5 1.5.2 1.7-.8l3.1-14.8c.3-1.3-.5-1.9-1.2-1.7z"/><path d="m7.3 14.6 10.6-6.7"/></svg></div>
+      <h4>TELEGRAM ADS</h4><p>Telegram channel promotion &amp; ads setup फ़्री।</p>
+    </div>
+    <div class="feat svc reveal">
+      <span class="free">FREE</span>
+      <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21l1.7-5A8.5 8.5 0 1 1 8 19.4z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1.2-1.4-2-.9-.8.8a4 4 0 0 1-2.4-2.4l.8-.8-.9-2z"/></svg></div>
+      <h4>WHATSAPP ADS</h4><p>Click-to-WhatsApp ads से सीधे chat leads पाएं।</p>
+    </div>
+    <div class="feat svc reveal">
+      <span class="free">FREE</span>
+      <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg></div>
+      <h4>TOOLS FREE</h4><p>काम आसान बनाने वाले ज़रूरी digital tools फ़्री।</p>
+    </div>
+    <div class="feat svc reveal">
+      <span class="free">FREE</span>
+      <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 9 12 4 2 9l10 5 10-5z"/><path d="M6 11v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5"/><path d="M22 9v6"/></svg></div>
+      <h4>TRAINING FREE</h4><p>Step-by-step training, आसान हिंदी में।</p>
+    </div>
+    <div class="feat svc reveal">
+      <span class="free">FREE</span>
+      <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg></div>
+      <h4>GUIDANCE FREE</h4><p>हर कदम पर 1-on-1 मार्गदर्शन और सपोर्ट।</p>
+    </div>
+    <div class="feat svc reveal">
+      <span class="free">FREE</span>
+      <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M19 8v6M22 11h-6"/></svg></div>
+      <h4>LEADS FREE</h4><p>आपके काम के लिए quality leads — बिल्कुल फ़्री।</p>
+    </div>
+  </div>
+  <div style="text-align:center;margin-top:26px" class="reveal">
+    <a class="btn btn-gold" href="https://wa.me/919634578053?text=Hello%20Digital%20MP%20Kashyap%2C%20mujhe%20free%20services%20ke%20baare%20mein%20jaankari%20chahiye." target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.5 12.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5.3-.5c.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 2.5 1 3 .8 3.6.7.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3z"/></svg>
+      Get Free Service
+    </a>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<section class="wrap">
+  <div class="head reveal">
+    <span class="label">Easy Steps</span>
+    <h3 class="gold">How It Works</h3>
+    <p>तीन आसान स्टेप्स में टीम से जुड़ें</p>
+  </div>
+  <div class="steps">
+    <div class="step reveal"><span class="num">1</span><div><h4>Join Telegram Channel</h4><p>हमारे Telegram चैनल से जुड़ें और सभी updates सबसे पहले पाएं।</p></div></div>
+    <div class="step reveal"><span class="num">2</span><div><h4>Say Hello on WhatsApp</h4><p>WhatsApp पर “Hi” भेजें और अपना introduction दें।</p></div></div>
+    <div class="step reveal"><span class="num">3</span><div><h4>Get Personal Guidance</h4><p>टीम गाइड से मार्गदर्शन लें और कम्युनिटी के साथ आगे बढ़ें।</p></div></div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<section class="wrap">
+  <div class="head reveal"><span class="label">Leadership</span>
+    <h3 class="gold">Meet Your Team Guide</h3></div>
+  <div class="guide reveal">
+    <div class="pic"><div class="disc"><img src="img/logo-600.jpg" alt="Digital MP Kashyap – The Team Eagle" loading="lazy"></div></div>
+    <div>
+      <span class="verified"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Official Team Guide</span>
+      <h4 class="gold">DIGITAL MP KASHYAP</h4>
+      <div class="role">Founder · The Team Eagle</div>
+      <p>THE TEAM EAGLE के साथ हमारा उद्देश्य है — सही जानकारी, ईमानदार मार्गदर्शन और एक मज़बूत कम्युनिटी सपोर्ट देना।</p>
+      <p>हर सदस्य को समय पर जवाब और साफ़ जानकारी मिले, यही हमारी प्राथमिकता है।</p>
+      <div class="tags"><span>Digital Guidance</span><span>Community Builder</span><span>Hindi Support</span></div>
+      <a class="tg-chip" href="https://t.me/DIGITAL_MP_KASHYAP" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2l-11 6.9-4.7-1.5c-1-.3-1-1 .2-1.5L20.5 3c.9-.3 1.6.2 1.4 1.3z"/></svg>@DIGITAL_MP_KASHYAP</a>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" style="padding-top:0">
+  <div class="cta-band reveal">
+    <div style="position:relative">
+      <h3 class="gold">Ready to join The Team Eagle?</h3>
+      <p>सिर्फ़ 30 सेकंड में Telegram चैनल जॉइन करें — बिल्कुल फ़्री।</p>
+    </div>
+    <a class="btn btn-gold" href="https://t.me/+cOr6XJhByYVmODg1" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2l-11 6.9-4.7-1.5c-1-.3-1-1 .2-1.5L20.5 3c.9-.3 1.6.2 1.4 1.3z"/></svg>
+      Join Now
+    </a>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<section class="wrap">
+  <div class="head reveal">
+    <span class="label">Help Center</span>
+    <h3 class="gold">Frequently Asked Questions</h3>
+    <p>आपके आम सवालों के जवाब</p>
+  </div>
+  <div class="faq">
+    <details class="reveal" open><summary><span><em>01</em>टीम से कैसे जुड़ें?</span></summary><p>ऊपर दिए “Join Our Team” बटन से Telegram चैनल जॉइन करें, फिर WhatsApp पर “Hi” भेजें।</p></details>
+    <details class="reveal"><summary><span><em>02</em>क्या जुड़ने का कोई चार्ज है?</span></summary><p>नहीं, कम्युनिटी से जुड़ना पूरी तरह फ़्री है।</p></details>
+    <details class="reveal"><summary><span><em>03</em>क्या Guidance मिलेगी?</span></summary><p>हाँ, टीम गाइड और कम्युनिटी सदस्य आपके सवालों में मदद करेंगे। ज़्यादा जानकारी के लिए WhatsApp पर पूछें।</p></details>
+    <details class="reveal"><summary><span><em>04</em>क्या कोई Income Guarantee है?</span></summary><p>नहीं। हम किसी भी तरह की कमाई या रिटर्न की गारंटी नहीं देते। कोई भी फ़ैसला अपनी समझ और रिसर्च से ही लें।</p></details>
+    <details class="reveal"><summary><span><em>05</em>Support कैसे मिलेगा?</span></summary><p>हमारे WhatsApp और Telegram चैनल पर संपर्क करें — टीम जल्द से जल्द जवाब देगी।</p></details>
+  </div>
+</section>
+
+<section class="wrap" style="padding-top:10px">
+  <div class="safety reveal">
+    <h4><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M12 8v4M12 16h.01"/></svg>Important Disclaimer &amp; Safety</h4>
+    <ul>
+      <li>यह पेज केवल सामान्य जानकारी और कम्युनिटी सपोर्ट के लिए है।</li>
+      <li>हम कभी भी आपका OTP, पासवर्ड, UPI PIN या बैंक डिटेल्स नहीं मांगते।</li>
+      <li>किसी भी आय, लाभ या रिटर्न की गारंटी नहीं दी जाती।</li>
+      <li>कोई भी पैसा लगाने से पहले स्वतंत्र रूप से जाँच ज़रूर करें।</li>
+    </ul>
+  </div>
+</section>
+
+<section class="wrap">
+  <div class="contact reveal">
+    <h3 class="gold">Connect With Us</h3>
+    <div class="who">DIGITAL MP KASHYAP</div>
+    <div class="num-line">WhatsApp: +91 96345 78053<br>Telegram: <a class="tg-handle" href="https://t.me/DIGITAL_MP_KASHYAP" target="_blank" rel="noopener">@DIGITAL_MP_KASHYAP</a></div>
+    <div class="row">
+      <a class="btn btn-wa" href="https://wa.me/919634578053?text=Hello%20Digital%20MP%20Kashyap%2C%20mujhe%20work%20ke%20baare%20mein%20jaankari%20chahiye." target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.5 12.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5.3-.5c.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 2.5 1 3 .8 3.6.7.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3z"/></svg>
+        Chat on WhatsApp
+      </a>
+      <a class="btn btn-tg" href="https://t.me/+cOr6XJhByYVmODg1" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2l-11 6.9-4.7-1.5c-1-.3-1-1 .2-1.5L20.5 3c.9-.3 1.6.2 1.4 1.3z"/></svg>
+        Join Telegram Channel
+      </a>
+      <a class="btn btn-tg-dm" href="https://t.me/DIGITAL_MP_KASHYAP" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2l-11 6.9-4.7-1.5c-1-.3-1-1 .2-1.5L20.5 3c.9-.3 1.6.2 1.4 1.3z"/></svg>
+        Message on Telegram
+      </a>
+    </div>
+    <button class="share" id="share" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg>Share this page</button>
+  </div>
+</section>
+
+<footer>
+  <div class="thanks reveal">
+    <div class="heart">❤</div>
+    <p class="t1 gold">Thank you from the bottom of our heart</p>
+    <p class="t2">दिल से धन्यवाद 🙏</p>
+    <p class="t3">— <b>THE TEAM EAGLE</b> &amp; <b>DIGITAL MP KASHYAP</b></p>
+  </div>
+  <div class="serif gold" style="font-size:16px;margin-bottom:6px">THE TEAM EAGLE</div>
+  © <span id="yr">2026</span> THE TEAM EAGLE · Digital MP Kashyap · All Rights Reserved
+</footer>
+
+<a class="float-wa" href="https://wa.me/919634578053" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.5 12.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5.3-.5c.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 2.5 1 3 .8 3.6.7.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3z"/></svg>
+</a>
+
+<div class="sheet" id="sheet" aria-hidden="true">
+  <div class="sheet-box" role="dialog" aria-labelledby="sheetTitle">
+    <button class="sheet-x" id="sheetX" type="button" aria-label="Close">×</button>
+    <img src="img/logo-160.jpg" alt="" width="64" height="64">
+    <h4 id="sheetTitle" class="gold">Install Team Eagle App</h4>
+    <p class="sub">फ़ोन की home screen पर app की तरह जोड़ें</p>
+    <ol id="sheetSteps"></ol>
+    <button class="btn btn-gold" id="sheetOk" type="button" style="width:100%">ठीक है</button>
+  </div>
+</div>
+
+<div class="toast" id="toast">Link copied ✓</div>
+
+<div class="mbar" id="mbar">
+  <a class="w" href="https://wa.me/919634578053?text=Hello%20Digital%20MP%20Kashyap%2C%20mujhe%20work%20ke%20baare%20mein%20jaankari%20chahiye." target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.5 12.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5.3-.5c.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 2.5 1 3 .8 3.6.7.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3z"/></svg>WhatsApp
+  </a>
+  <a class="t" href="https://t.me/+cOr6XJhByYVmODg1" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2l-11 6.9-4.7-1.5c-1-.3-1-1 .2-1.5L20.5 3c.9-.3 1.6.2 1.4 1.3z"/></svg>Telegram
+  </a>
+</div>
+
+<script>
+  document.getElementById('yr').textContent = new Date().getFullYear();
+  // lets :active tap colours show on iPhone
+  document.addEventListener('touchstart', () => {}, { passive: true });
+  // show bottom bar after the hero buttons scroll out of view
+  const bar = document.getElementById('mbar');
+  const heroBtns = document.querySelector('.duo');
+  new IntersectionObserver(([e]) => bar.classList.toggle('on', !e.isIntersecting && e.boundingClientRect.top < 0)).observe(heroBtns);
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('show'); io.unobserve(e.target); } }), { threshold: .12 });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+  // scroll progress
+  const prog = document.getElementById('progress');
+  addEventListener('scroll', () => {
+    const h = document.documentElement.scrollHeight - innerHeight;
+    prog.style.width = (h > 0 ? scrollY / h * 100 : 0) + '%';
+  }, { passive: true });
+
+  // only one FAQ open at a time
+  const faqs = document.querySelectorAll('.faq details');
+  faqs.forEach(d => d.addEventListener('toggle', () => { if (d.open) faqs.forEach(o => o !== d && (o.open = false)); }));
+
+  // share
+  const toast = document.getElementById('toast');
+  // load the logo early so it can be attached instantly when sharing
+  let logoFile = null;
+  fetch('img/og-image.jpg').then(r => r.blob())
+    .then(b => { logoFile = new File([b], 'the-team-eagle.jpg', { type: 'image/jpeg' }); }).catch(() => {});
+  document.getElementById('share').addEventListener('click', async () => {
+    const url = location.href.split('#')[0];
+    const text = 'THE TEAM EAGLE – Digital MP Kashyap\nसही जानकारी • बेहतर मार्गदर्शन • मज़बूत टीम सपोर्ट\n👉 ' + url;
+    const data = { title: 'THE TEAM EAGLE', text, url };
+    if (navigator.share) {
+      // share logo + text + link together where the phone supports it
+      if (logoFile && navigator.canShare && navigator.canShare({ files: [logoFile] })) {
+        try { await navigator.share({ files: [logoFile], title: data.title, text }); return; }
+        catch (e) { if (e.name === 'AbortError') return; }
+      }
+      try { await navigator.share(data); } catch (e) {}
+      return;
+    }
+    try { await navigator.clipboard.writeText(location.href); } catch (e) {}
+    toast.classList.add('on'); setTimeout(() => toast.classList.remove('on'), 1800);
+  });
+
+  // ===== INSTALL APP =====
+  const navEl = document.querySelector('nav');
+  const installBtn = document.getElementById('installBtn');
+  const sheet = document.getElementById('sheet'), steps = document.getElementById('sheetSteps');
+  const isStandalone = matchMedia('(display-mode: standalone)').matches || navigator.standalone;
+  if (isStandalone) navEl.classList.add('installed');
+  let deferredPrompt = null, promptWaiters = [];
+  addEventListener('beforeinstallprompt', e => {
+    e.preventDefault(); deferredPrompt = e;
+    promptWaiters.forEach(f => f(e)); promptWaiters = [];
+  });
+  // wait a little for the browser's install event if the button was tapped very early
+  const waitForPrompt = ms => deferredPrompt ? Promise.resolve(deferredPrompt)
+    : new Promise(res => { promptWaiters.push(res); setTimeout(() => res(deferredPrompt), ms); });
+  addEventListener('appinstalled', () => { navEl.classList.add('installed'); deferredPrompt = null; });
+  function openSheet() {
+    const ua = navigator.userAgent;
+    const inApp = /FBAN|FBAV|Instagram|WhatsApp|Line\/|Telegram|; wv\)/i.test(ua);
+    if (inApp) {
+      steps.innerHTML = '<li><span>ऊपर <b>⋮ menu</b> दबाएं</span></li><li><span><b>Open in Chrome</b> / <b>Open in browser</b> चुनें</span></li><li><span>वहाँ <b>Install</b> बटन दबाएं — एक क्लिक में install ✅</span></li>';
+      sheet.classList.add('on'); sheet.setAttribute('aria-hidden', 'false'); return;
+    }
+    const ios = /iphone|ipad|ipod/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+    steps.innerHTML = ios
+      ? '<li><span>Safari में नीचे <b>Share</b> बटन (⬆️) दबाएं</span></li><li><span>नीचे स्क्रॉल करके <b>Add to Home Screen</b> चुनें</span></li><li><span>ऊपर <b>Add</b> दबाएं — हो गया! ✅</span></li>'
+      : '<li><span>ब्राउज़र में ऊपर <b>⋮ menu</b> (तीन डॉट) दबाएं</span></li><li><span><b>Install app</b> या <b>Add to Home screen</b> चुनें</span></li><li><span><b>Install</b> दबाएं — हो गया! ✅</span></li>';
+    sheet.classList.add('on'); sheet.setAttribute('aria-hidden', 'false');
+  }
+  function closeSheet() { sheet.classList.remove('on'); sheet.setAttribute('aria-hidden', 'true'); }
+  installBtn.addEventListener('click', async () => {
+    const label = installBtn.querySelector('span'), old = label.textContent;
+    if (!deferredPrompt) { label.textContent = '...'; await waitForPrompt(2500); label.textContent = old; }
+    if (deferredPrompt) {
+      deferredPrompt.prompt();
+      const { outcome } = await deferredPrompt.userChoice;
+      deferredPrompt = null;
+      if (outcome === 'accepted') navEl.classList.add('installed');
+    } else openSheet();
+  });
+  document.getElementById('sheetX').addEventListener('click', closeSheet);
+  document.getElementById('sheetOk').addEventListener('click', closeSheet);
+  sheet.addEventListener('click', e => { if (e.target === sheet) closeSheet(); });
+  if ('serviceWorker' in navigator && location.protocol !== 'file:') navigator.serviceWorker.register('sw.js').catch(() => {});
+
+  // gold particles in hero
+  const cv = document.getElementById('sparks'), cx = cv.getContext('2d');
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let W, H, parts = [];
+  function size() {
+    const r = devicePixelRatio || 1;
+    W = cv.offsetWidth; H = cv.offsetHeight;
+    cv.width = W * r; cv.height = H * r; cx.setTransform(r, 0, 0, r, 0, 0);
+    parts = Array.from({ length: Math.round(W / 14) }, () => ({
+      x: Math.random() * W, y: Math.random() * H, r: Math.random() * 1.6 + .4,
+      s: Math.random() * .35 + .1, a: Math.random() * .6 + .2, t: Math.random() * 6.28
+    }));
+  }
+  function draw() {
+    cx.clearRect(0, 0, W, H);
+    for (const p of parts) {
+      p.y -= p.s; p.t += .02; if (p.y < -5) { p.y = H + 5; p.x = Math.random() * W; }
+      cx.globalAlpha = p.a * (.6 + .4 * Math.sin(p.t));
+      cx.fillStyle = '#f7d98b'; cx.beginPath(); cx.arc(p.x + Math.sin(p.t) * 4, p.y, p.r, 0, 6.28); cx.fill();
+    }
+    if (!reduce) requestAnimationFrame(draw);
+  }
+  size(); draw(); addEventListener('resize', size);
+</script>
+</body>
+</html>
